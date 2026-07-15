@@ -1,0 +1,12 @@
+# Copy to `server.yml` and edit.  (server.yml is git-ignored.)
+# Full reference: https://docs.ntfy.sh/config/
+
+# Public URL clients use to reach this ntfy instance.
+base-url: "http://YOUR_SERVER_IP:8082"
+cache-file: "/var/cache/ntfy/cache.db"
+cache-duration: "12h"
+
+# Optional hardening: require auth so only holders of a token can publish/subscribe.
+# See https://docs.ntfy.sh/config/#access-control
+# auth-file: "/var/cache/ntfy/auth.db"
+# auth-default-access: "deny-all"

@@ -1,0 +1,17 @@
+services:
+  doorbell-notify:
+    build: .
+    image: doorbell-notify:local
+    container_name: doorbell-notify
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      TZ: "UTC"
+    # host networking: the container needs LAN access to the doorbell
+    # (e.g. 192.168.1.x:9000) and to reach your ntfy server. Simplest is host net.
+    network_mode: host
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

@@ -1,0 +1,16 @@
+# Secrets / local config — never commit these
+server/doorbell-notify/.env
+server/ntfy/server.yml
+windows-client/config.ps1
+
+# Runtime data
+server/ntfy/cache/
+**/*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
